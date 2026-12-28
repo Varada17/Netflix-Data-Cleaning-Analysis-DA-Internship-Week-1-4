@@ -84,3 +84,33 @@ Country and genre counts include titles associated with multiple categories.
 This project provided practical experience in data acquisition, data inspection, missing-value handling, data standardisation, data validation and exploratory data analysis.
 
 It demonstrates the use of Python and Pandas to transform a raw dataset into a structured and analysis-ready dataset.
+
+
+---
+
+## Week 2 – Analyse with Formulas
+
+### Objective
+Analyse the cleaned Netflix Movies and TV Shows dataset using spreadsheet formulas and Pivot Tables.
+
+### Work Completed
+- Applied spreadsheet formulas: COUNTA, AVERAGE, COUNTIF, SUM, SUMIF, MAX, MIN, VLOOKUP and IF.
+- Created a Pivot Table to analyse the distribution of Movies and TV Shows.
+- Created another Pivot Table to identify the years with the highest number of Netflix titles.
+- Calculated key statistics and documented analytical findings.
+
+### Key Findings
+- Total Netflix titles: 8,807
+- Movies: 6,131
+- TV Shows: 2,676
+- Average release year: 2014.18
+- Highest release year: 2018, with 1,147 titles.
+- Titles released after 2015: 5,656.
+
+### Google Sheets
+[View Netflix Data Analysis – Week 1 & Week 2](https://docs.google.com/spreadsheets/d/1GWEiqeQFgIjKL6eEE5qbUCNwPusXzRv4dX8ucqenZvo/edit?usp=sharing)
+
+### Tools Used
+Google Sheets, Spreadsheet Formulas, Pivot Tables.
+
+**Week 2 Status: Completed**
