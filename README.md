@@ -84,6 +84,47 @@ Country and genre counts include titles associated with multiple categories.
 This project provided practical experience in data acquisition, data inspection, missing-value handling, data standardisation, data validation and exploratory data analysis.
 
 It demonstrates the use of Python and Pandas to transform a raw dataset into a structured and analysis-ready dataset.
+## Week 3 – Visualise the Data
+
+### Objective
+Visualise the cleaned Netflix Movies and TV Shows dataset using different chart types and create a dashboard to present important analytical findings.
+
+### Work Completed
+- Studied chart selection principles using the UC Berkeley Library article on choosing chart types.
+- Created five different visualisations using Google Sheets.
+- Created a pie chart to represent Movies vs TV Shows distribution.
+- Created a line chart to analyse Netflix content release trends by year.
+- Created a horizontal bar chart to identify the Top 10 countries by Netflix content.
+- Created a horizontal bar chart to analyse the Top 10 genres.
+- Created a column chart to examine Netflix content rating distribution.
+- Arranged all five charts into a single dashboard.
+
+### Key Findings
+- Total Netflix titles: 8,807
+- Movies: 6,131
+- TV Shows: 2,676
+- Highest country representation: India (1,046 titles)
+- Top genres: International Movies (2,752), Dramas (2,427) and Comedies (1,674).
+- Most common content ratings: TV-MA (3,207) and TV-14 (2,160).
+- Highest release-year representation: 2018 (1,147 titles).
+
+### Charts Created
+1. Netflix Content Distribution – Movies vs TV Shows
+2. Netflix Content Release Trends (1925–2021)
+3. Top 10 Countries by Netflix Content
+4. Top 10 Genres on Netflix
+5. Netflix Content Rating Distribution
+
+### Google Sheets
+[View Netflix Data Analysis – Week 1, Week 2 and Week 3](https://docs.google.com/spreadsheets/d/1GWEiqeQFgIjKL6eEE5qbUCNwPusXzRv4dX8ucqenZvo/edit?usp=sharing)
+
+### Reference Article
+[UC Berkeley Library – Choosing a Chart Type](https://guides.lib.berkeley.edu/data-visualization/type)
+
+### Tools Used
+Google Sheets, Spreadsheet Formulas, Charts and Data Visualisation.
+
+**Week 3 Status: Completed**
 
 
 ---
