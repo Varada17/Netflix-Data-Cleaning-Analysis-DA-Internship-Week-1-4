@@ -84,6 +84,35 @@ Country and genre counts include titles associated with multiple categories.
 This project provided practical experience in data acquisition, data inspection, missing-value handling, data standardisation, data validation and exploratory data analysis.
 
 It demonstrates the use of Python and Pandas to transform a raw dataset into a structured and analysis-ready dataset.
+
+## Week 2 – Analyse with Formulas
+
+### Objective
+Analyse the cleaned Netflix Movies and TV Shows dataset using spreadsheet formulas and Pivot Tables.
+
+### Work Completed
+- Applied spreadsheet formulas: COUNTA, AVERAGE, COUNTIF, SUM, SUMIF, MAX, MIN, VLOOKUP and IF.
+- Created a Pivot Table to analyse the distribution of Movies and TV Shows.
+- Created another Pivot Table to identify the years with the highest number of Netflix titles.
+- Calculated key statistics and documented analytical findings.
+
+### Key Findings
+- Total Netflix titles: 8,807
+- Movies: 6,131
+- TV Shows: 2,676
+- Average release year: 2014.18
+- Highest release year: 2018, with 1,147 titles.
+- Titles released after 2015: 5,656.
+
+### Google Sheets
+[View Netflix Data Analysis – Week 1 & Week 2](https://docs.google.com/spreadsheets/d/1GWEiqeQFgIjKL6eEE5qbUCNwPusXzRv4dX8ucqenZvo/edit?usp=sharing)
+
+### Tools Used
+Google Sheets, Spreadsheet Formulas, Pivot Tables.
+
+**Week 2 Status: Completed**
+
+
 ## Week 3 – Visualise the Data
 
 ### Objective
@@ -129,29 +158,57 @@ Google Sheets, Spreadsheet Formulas, Charts and Data Visualisation.
 
 ---
 
-## Week 2 – Analyse with Formulas
+
+## Week 4 – Write the Insights Report
 
 ### Objective
-Analyse the cleaned Netflix Movies and TV Shows dataset using spreadsheet formulas and Pivot Tables.
+Prepare a structured insights report based on the analysis and visualisations completed during Weeks 2 and 3 of the Netflix Data Analytics Internship.
 
 ### Work Completed
-- Applied spreadsheet formulas: COUNTA, AVERAGE, COUNTIF, SUM, SUMIF, MAX, MIN, VLOOKUP and IF.
-- Created a Pivot Table to analyse the distribution of Movies and TV Shows.
-- Created another Pivot Table to identify the years with the highest number of Netflix titles.
-- Calculated key statistics and documented analytical findings.
+- Reviewed the findings obtained through spreadsheet formulas and Pivot Tables.
+- Analysed the five visualisations created during Week 3.
+- Prepared six key findings supported by numerical results and charts.
+- Developed three practical recommendations based on the analytical findings.
+- Documented the limitations of the dataset and analysis.
+- Compiled the findings and recommendations into a structured Word report.
+- Included the Google Sheets workbook and dashboard reference.
+
+### Report Sections
+1. About the Data
+2. Questions Asked
+3. Key Findings
+4. Recommendations
+5. Limitations
 
 ### Key Findings
-- Total Netflix titles: 8,807
-- Movies: 6,131
-- TV Shows: 2,676
-- Average release year: 2014.18
-- Highest release year: 2018, with 1,147 titles.
+- Total Netflix titles: 8,807.
+- Movies: 6,131.
+- TV Shows: 2,676.
+- Highest release-year representation: 2018, with 1,147 titles.
+- Top genres: International Movies, Dramas and Comedies.
+- Most common content ratings: TV-MA and TV-14.
 - Titles released after 2015: 5,656.
 
+### Recommendations
+- Use content distribution insights to support catalogue planning.
+- Use genre and release-year trends to improve content discovery and promotional strategies.
+- Improve content-rating communication and age-appropriate viewing awareness.
+
+### Limitations
+- The analysis is descriptive and does not include audience engagement or revenue data.
+- Country and genre fields may contain multiple entries for individual titles.
+- Missing information may affect the completeness of certain analyses.
+- The dataset represents a particular catalogue snapshot rather than current Netflix content.
+
 ### Google Sheets
-[View Netflix Data Analysis – Week 1 & Week 2](https://docs.google.com/spreadsheets/d/1GWEiqeQFgIjKL6eEE5qbUCNwPusXzRv4dX8ucqenZvo/edit?usp=sharing)
+[View Netflix Data Analysis – Weeks 1, 2 and 3](https://docs.google.com/spreadsheets/d/1GWEiqeQFgIjKL6eEE5qbUCNwPusXzRv4dX8ucqenZvo/edit?usp=sharing)
+
+### GitHub Repository
+Netflix Data Cleaning and Analysis – Data Analytics Internship (Weeks 1–4)
 
 ### Tools Used
-Google Sheets, Spreadsheet Formulas, Pivot Tables.
+Google Sheets, Spreadsheet Formulas, Pivot Tables, Data Visualisation and Microsoft Word.
 
-**Week 2 Status: Completed**
+**Week 4 Status: Completed**
+
+**Data Analytics Internship – Weeks 1 to 4: COMPLETED**
